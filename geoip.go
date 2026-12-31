@@ -125,6 +125,10 @@ func (service geoipServiceOp) Get(
 		}
 	}
 
+	if respErr := checkResponse(resp.Response); respErr != nil {
+		return nil, resp, respErr
+	}
+
 	return &geoipResp.GeoIPResponse, resp, nil
 }
 

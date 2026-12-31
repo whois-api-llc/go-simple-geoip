@@ -66,7 +66,7 @@ IP Geolocation API lets you check geographical location by IP address, domain na
 ```go
 
 // Make request to get parsed IP Geolocation API response for the client's public IP address
-geoipResp, resp, err := client.GeoipService.Get(ctx)
+geoipResp, _, err := client.GeoipService.Get(ctx)
 if err != nil {
     log.Fatal(err)
 }
